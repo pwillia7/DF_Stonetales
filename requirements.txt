@@ -1,0 +1,6 @@
+httpx
+pydantic
+jinja2
+matplotlib
+# The CLI uses argparse instead of Typer to avoid extra dependencies
+# Optionally install typer if you wish to explore a richer CLI experience.

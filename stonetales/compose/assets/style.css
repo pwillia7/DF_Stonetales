@@ -1,0 +1,55 @@
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  margin: 0;
+  padding: 0;
+  background: #fafafa;
+  color: #333;
+}
+
+header, footer {
+  background: #333;
+  color: #fff;
+  padding: 1rem;
+  text-align: center;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2rem;
+}
+
+article.story {
+  padding: 1rem 2rem;
+  max-width: 800px;
+  margin: auto;
+}
+
+section.timeline-chart {
+  max-width: 800px;
+  margin: auto;
+  padding: 1rem 2rem;
+}
+
+section.arcs {
+  max-width: 800px;
+  margin: auto;
+  padding: 1rem 2rem;
+}
+
+.arc {
+  margin-bottom: 2rem;
+}
+
+.illustrations {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+  padding: 1rem;
+}
+
+.illustration {
+  max-width: 250px;
+  border-radius: 4px;
+}
